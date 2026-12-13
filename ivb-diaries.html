@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IVB Diaries · Shubh Chordia</title>
+  <meta name="description" content="A running record of Shubh Chordia's time at IVB, the Institute of Venture Building.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head grid">
+    <a class="mark" href="index.html">Shubh Chordia</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="learning-philosophy.html">Learning Philosophy</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="ivb-diaries.html" aria-current="page">IVB Diaries</a></li>
+        <li class="nav-contact"><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="plate grid">
+      <div class="plate-shape shape-column" aria-hidden="true"></div>
+      <h1>IVB Diaries</h1>
+      <p class="plate-sub">A running record of my time at IVB, the Institute of Venture Building. Newest first.</p>
+    </header>
+
+    <section class="section grid" aria-label="Entries, newest first">
+      <!--
+        EDIT: add a new entry at the TOP of this list by copying one <li class="entry"> block.
+        Move id="latest" onto the new entry (give the old one id="entry-N").
+      -->
+      <ol class="diary" reversed>
+        <li class="entry" id="latest">
+          <p class="entry-date"><span class="unprinted">[Date]</span></p>
+          <h2><span class="unprinted">[Entry title]</span></h2>
+          <div class="entry-body">
+            <p class="unprinted">[What happened this week at IVB, what you tried, what you learned, and what you'd do differently.]</p>
+          </div>
+        </li>
+        <li class="entry" id="entry-1">
+          <p class="entry-date"><span class="unprinted">[Date]</span></p>
+          <h2><span class="unprinted">[Entry title]</span></h2>
+          <div class="entry-body">
+            <p class="unprinted">[Your first entry: why you chose IVB and what you hope to build.]</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="close grid on-ink" id="contact">
+    <h2>Building something? Let's talk.</h2>
+    <div class="close-cta">
+      <a class="btn" href="mailto:shubhchordia290@gmail.com">
+        Email me
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 5.5 19.5 12 13 18.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
+      </a>
+      <a class="close-email" href="mailto:shubhchordia290@gmail.com">shubhchordia290@gmail.com</a>
+    </div>
+    <ul class="close-links">
+      <li><span class="unprinted">[LinkedIn URL]</span></li>
+    </ul>
+    <p class="close-foot">© Shubh Chordia</p>
+  </footer>
+</body>
+</html>

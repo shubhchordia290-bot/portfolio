@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T10:26:06.648Z",
+  "title": "Design System: Shubh Chordia",
+  "extensions": {
+    "colorMeta": {
+      "signal-red": {
+        "role": "primary",
+        "displayName": "Signal Red",
+        "canonical": "#e2231a",
+        "tonalRamp": [
+          "#3d0806",
+          "#6b0f0b",
+          "#9a1610",
+          "#c81e16",
+          "#e2231a",
+          "#ef6a63",
+          "#f7aaa6",
+          "#ffe3e1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Poster Ink",
+        "canonical": "#0d0d0d",
+        "tonalRamp": [
+          "#0d0d0d",
+          "#1f2022",
+          "#3a3d42",
+          "#4a4d52",
+          "#6c7077",
+          "#8a9098",
+          "#b9bdc3",
+          "#eceef0"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Second Ink",
+        "canonical": "#4a4d52",
+        "tonalRamp": [
+          "#1f2022",
+          "#2e3034",
+          "#3a3d42",
+          "#4a4d52",
+          "#6c7077",
+          "#8a9098",
+          "#b9bdc3",
+          "#eceef0"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Offset Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#3a3d42",
+          "#6c7077",
+          "#8a9098",
+          "#b9bdc3",
+          "#d5d8dc",
+          "#e6e8eb",
+          "#f4f5f6",
+          "#ffffff"
+        ]
+      },
+      "grid-rule": {
+        "role": "neutral",
+        "displayName": "Grid Hairline",
+        "canonical": "#c9ccd1",
+        "tonalRamp": [
+          "#2e3034",
+          "#4a4d52",
+          "#6c7077",
+          "#8a9098",
+          "#aeb2b8",
+          "#c9ccd1",
+          "#e0e2e5",
+          "#f4f5f6"
+        ]
+      },
+      "on-red-2": {
+        "role": "primary",
+        "displayName": "Red Tint",
+        "canonical": "#ffe3e1",
+        "tonalRamp": [
+          "#9a1610",
+          "#c81e16",
+          "#e2231a",
+          "#ef6a63",
+          "#f7aaa6",
+          "#fcc9c5",
+          "#ffe3e1",
+          "#fff4f3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The landing name only; plate titles use the same cut at clamp(3rem, 11vw, 10.5rem), line-height 0.86."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Index-row titles and the contact close heading."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Role names, diary entry titles, principle heads; hero line and leads at 600-700."
+      },
+      "body-large": {
+        "displayName": "Body large",
+        "purpose": "Prose, plate subtitles, principle text; 68ch cap."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, index descriptions; diary bodies at 1.6 leading."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Name mark, nav, dates, section heads, buttons. Never uppercase."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing curve for every transition."
+      },
+      {
+        "name": "index-wipe",
+        "value": "clip-path 0.55s",
+        "purpose": "Red field wipes in from the left under a hovered or focused index row."
+      },
+      {
+        "name": "button-invert",
+        "value": "background-color, color 0.25s",
+        "purpose": "Button colour inversion on hover."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "transform 0.35s (button, 4px) / 0.45s (index row, 6px)",
+        "purpose": "Arrow slides right on hover."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none",
+        "purpose": "All transitions removed under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "860px"
+      },
+      {
+        "name": "phone-small",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button on Red",
+      "kind": "button",
+      "refersTo": "button-on-red",
+      "description": "Flat paper block on the red hero field; inverts to ink on hover.",
+      "html": "<div style=\"background:#e2231a;padding:2rem\"><a class=\"ds-btn-on-red\" href=\"#\">Get in touch <svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h16M13 5.5 19.5 12 13 18.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"square\"/></svg></a></div>",
+      "css": ".ds-btn-on-red { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.95rem 1.4rem; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 1.0625rem; text-decoration: none; background: #ffffff; color: #0d0d0d; border: 2px solid #ffffff; border-radius: 0; transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), color 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-btn-on-red:hover { background: #0d0d0d; color: #ffffff; border-color: #0d0d0d; } .ds-btn-on-red:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; } .ds-arrow { width: 1.15em; height: 1.15em; transition: transform 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-btn-on-red:hover .ds-arrow { transform: translateX(4px); }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Flat signal-red block on the ink close band, with the email address beside it as a red-underlined text link; inverts to paper on hover.",
+      "html": "<div style=\"background:#0d0d0d;padding:2rem\"><a class=\"ds-btn-primary\" href=\"#\">Email me <svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h16M13 5.5 19.5 12 13 18.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"square\"/></svg></a> <a class=\"ds-close-email\" href=\"#\">name@example.com</a></div>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.95rem 1.4rem; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 1.0625rem; text-decoration: none; background: #e2231a; color: #ffffff; border: 2px solid #e2231a; border-radius: 0; transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), color 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { background: #ffffff; color: #0d0d0d; border-color: #ffffff; } .ds-btn-primary:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; } .ds-arrow { width: 1.15em; height: 1.15em; transition: transform 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover .ds-arrow { transform: translateX(4px); } .ds-close-email { margin-left: 1.5rem; color: #ffffff; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: 1.3rem; font-weight: 600; text-decoration: underline; text-decoration-color: #e2231a; text-decoration-thickness: 2px; text-underline-offset: 0.22em; } .ds-close-email:hover { text-decoration-thickness: 4px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "site-nav",
+      "description": "Name mark left, links right, 1px ink base rule; current and hovered links get a 4px red underline.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-mark\" href=\"#\">Shubh Chordia</a><ul><li><a href=\"#\" aria-current=\"page\">Learning Philosophy</a></li><li><a href=\"#\">Experience</a></li><li><a href=\"#\">IVB Diaries</a></li><li><a href=\"#\">Contact</a></li></ul></header>",
+      "css": ".ds-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.6rem; padding: 1.25rem 2rem; border-bottom: 1px solid #0d0d0d; background: #ffffff; color: #0d0d0d; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-mark { font-weight: 800; font-size: 1.3rem; letter-spacing: -0.02em; text-decoration: none; color: inherit; } .ds-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; } .ds-nav ul a { color: inherit; text-decoration: none; font-weight: 600; padding-block: 0.25rem; } .ds-nav ul a:hover, .ds-nav ul a[aria-current=\"page\"] { text-decoration: underline; text-decoration-color: #e2231a; text-decoration-thickness: 4px; text-underline-offset: 0.35em; } .ds-nav a:focus-visible { outline: 3px solid #0d0d0d; outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "Ink text, 2px red underline; thickens to 4px on hover.",
+      "html": "<p class=\"ds-p\">Read the <a class=\"ds-link\" href=\"#\">IVB Diaries</a> for the running record.</p>",
+      "css": ".ds-p { font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: 1.0625rem; line-height: 1.5; color: #0d0d0d; } .ds-link { color: inherit; text-decoration: underline; text-decoration-color: #e2231a; text-decoration-thickness: 2px; text-underline-offset: 0.22em; } .ds-link:hover { text-decoration-thickness: 4px; } .ds-link:focus-visible { outline: 3px solid #0d0d0d; outline-offset: 3px; }"
+    },
+    {
+      "name": "Index Row",
+      "kind": "custom",
+      "refersTo": "index-row-hover",
+      "description": "Signature: full-width page link between 2px rules; a red field wipes in from the left on hover or focus.",
+      "html": "<ul class=\"ds-index\"><li><a class=\"ds-row\" href=\"#\"><span class=\"ds-row-title\">Experience</span><span class=\"ds-row-desc\">Where I've worked, what I built, and what changed because of it.</span><svg class=\"ds-row-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h16M13 5.5 19.5 12 13 18.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\"/></svg></a></li></ul>",
+      "css": ".ds-index { list-style: none; margin: 0; padding: 0; border-top: 2px solid #0d0d0d; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #0d0d0d; } .ds-index li { border-bottom: 2px solid #0d0d0d; } .ds-row { position: relative; isolation: isolate; display: grid; grid-template-columns: 7fr 4fr 1fr; gap: 1rem; align-items: center; padding: 1.5rem 0; color: inherit; text-decoration: none; } .ds-row::before { content: ''; position: absolute; inset: 0 -1.5rem; background: #e2231a; clip-path: inset(0 100% 0 0); transition: clip-path 0.55s cubic-bezier(0.16,1,0.3,1); z-index: -1; } .ds-row:hover::before, .ds-row:focus-visible::before { clip-path: inset(0 0 0 0); } .ds-row:hover, .ds-row:focus-visible { color: #ffffff; outline: none; } .ds-row-title { font-size: clamp(2.4rem, 5vw, 4.5rem); font-weight: 800; line-height: 0.95; letter-spacing: -0.035em; } .ds-row-desc { font-size: 1.0625rem; line-height: 1.4; } .ds-row-arrow { justify-self: end; width: 2.25rem; transition: transform 0.45s cubic-bezier(0.16,1,0.3,1); } .ds-row:hover .ds-row-arrow { transform: translateX(6px); } @media (prefers-reduced-motion: reduce) { .ds-row::before, .ds-row-arrow { transition: none; } }"
+    },
+    {
+      "name": "Poster Plate",
+      "kind": "card",
+      "refersTo": "plate",
+      "description": "Inner-page opener: grid hairlines, one red shape (circle shown; rectilinear shapes snap to col8-x), title crossing it, subtitle on a paper ground that knocks out the hairlines, 2px ink rule beneath.",
+      "html": "<header class=\"ds-plate\"><div class=\"ds-plate-circle\" aria-hidden=\"true\"></div><h1>Learning Philosophy</h1><p>How I learn, and the principles I hold myself to.</p></header>",
+      "css": ".ds-plate { position: relative; overflow: hidden; min-height: 22rem; display: grid; align-content: end; padding: 3rem 2rem 2rem; border-bottom: 2px solid #0d0d0d; background: #ffffff repeating-linear-gradient(to right, #c9ccd1 0 1px, transparent 1px 8.33%); color: #0d0d0d; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-plate-circle { position: absolute; right: 4%; top: -2rem; width: 18rem; aspect-ratio: 1; border-radius: 50%; background: #e2231a; } .ds-plate h1 { position: relative; margin: 0; font-size: clamp(3rem, 11vw, 7rem); font-weight: 850; line-height: 0.86; letter-spacing: -0.04em; } .ds-plate p { position: relative; margin: 1.75rem 0 0; max-width: 46ch; font-size: 1.3rem; font-weight: 500; line-height: 1.35; justify-self: start; background: #ffffff; padding-block: 0.2rem; }"
+    },
+    {
+      "name": "Experience Band",
+      "kind": "custom",
+      "refersTo": "band",
+      "description": "One role as a full-width row: when / role and org / detail, between 2px ink rules.",
+      "html": "<ul class=\"ds-bands\"><li class=\"ds-band\"><p class=\"ds-when\">2025 – now</p><div><h2>Venture builder</h2><p class=\"ds-org\">IVB, Institute of Venture Building</p></div><p>What I built there and one concrete result.</p></li></ul>",
+      "css": ".ds-bands { list-style: none; margin: 0; padding: 0; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #0d0d0d; } .ds-band { display: grid; grid-template-columns: 2fr 5fr 5fr; gap: 0.75rem 1.5rem; padding: 2rem 0; border-top: 2px solid #0d0d0d; border-bottom: 2px solid #0d0d0d; } .ds-band p { margin: 0; line-height: 1.5; } .ds-when { font-weight: 700; } .ds-band h2 { margin: 0; font-size: clamp(1.6rem, 2.4vw, 2.2rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; } .ds-org { margin-top: 0.35rem !important; font-weight: 600; color: #4a4d52; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Swiss Poster Series",
+    "overview": "Every page is a strictly gridded poster where type is the image. White stock, black ink, one signal-red field per page, and a cool grey hairline grid that shows the twelve columns the poster is built on. One grotesk family carries everything, set flush-left and ragged-right; the display sizes are at poster scale, heavy and tight, and they are allowed to run across the red field.\n\nGeometry is the only ornament: a red field, a black rule, a circle, a column, a set of bands. There are no photographs, no gradients as decoration, no shadows and no rounded corners. Density is low on the plates and calm in the reading sections, where content sits in fixed column spans (heads in columns 1-3, prose from column 5) so every page reads as one series.\n\nThe poster is static. Motion is confined to the red wipe under index rows, the arrow nudge on actions and the thickening link underline.",
+    "keyCharacteristics": [
+      "12-column grid, visible as grey hairlines behind poster plates.",
+      "One red field per page; everything else is black, white and grey.",
+      "One family (Archivo variable), weights 400 to 850, negative tracking at display sizes.",
+      "Square corners and flat surfaces everywhere; black rules (1px and 2px) do the structuring.",
+      "Content stacks as full-width horizontal rows: index rows, experience bands, diary entries, principles."
+    ],
+    "rules": [
+      {
+        "name": "The One Field Rule",
+        "body": "Each page carries exactly one red field (the hero field, or one plate shape). Red elsewhere is limited to small signals: underlines, the now dot, the hover wipe, the action block on ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hairline Is Not Ink Rule",
+        "body": "Grey is for the grid and secondary text only. Rules that divide content are black.",
+        "section": "colors"
+      },
+      {
+        "name": "The Type Is The Image Rule",
+        "body": "No pictures stand in for a headline. Scale and weight of Archivo do the visual work.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flush-Left Rule",
+        "body": "All type is flush-left, ragged-right, with text-wrap: balance on headings and pretty on paragraphs. Nothing is centred.",
+        "section": "typography"
+      },
+      {
+        "name": "The Snap To Grid Rule",
+        "body": "Red geometry starts and ends on grid lines (use `col8-x` or another column line computed the same way), never on a percentage. Two exceptions: the circle is placed freely (right 4%), and at 860px and below, where the hairlines are hidden, the bands clip at 70% and the column is 24vw wide on the right edge.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hairlines Behind Display Only Rule",
+        "body": "Grid hairlines may run behind display type and red geometry, never behind body text; body text on a plate gets a paper ground.",
+        "section": "layout"
+      },
+      {
+        "name": "The Printed Flat Rule",
+        "body": "Nothing floats. Separation comes from black rules, the red field and the ink close band.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do place every element on the 12-column grid using the recurring spans listed in Layout.",
+      "Do give each page one red field and keep all other red to underlines, the wipe and the action.",
+      "Do set display type in Archivo at 800-850 with negative tracking (-0.035em to -0.04em) and tight leading.",
+      "Do snap rectilinear red geometry to grid lines (`col8-x`), and keep hairlines out from behind body text.",
+      "Do separate content with black rules (1px or 2px), never with boxes or backgrounds.",
+      "Do add new diary entries, roles and principles as another full-width row of the existing pattern.",
+      "Do keep motion to the index wipe, arrow nudges and underline thickening, all disabled under reduced motion."
+    ],
+    "donts": [
+      "Don't round corners, add shadows, blurs or gradients-as-decoration.",
+      "Don't introduce a second accent colour or a second typeface.",
+      "Don't centre type or set it in uppercase tracked labels.",
+      "Don't lay collections out as card grids.",
+      "Don't animate the poster itself (name, plate, shapes)."
+    ]
+  }
+}
